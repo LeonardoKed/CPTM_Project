@@ -1,0 +1,120 @@
+# .gitignore para projetos de API em C# (.NET)
+
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored if you use package restore
+packages/
+# Uncomment if using the old 'project.json' format:
+#project.lock.json
+# Uncomment if using ASP.NET Core RC2:
+#global.json
+
+# Resharper
+*.DotSettings.user
+
+# Windows image file caches
+Thumbs.db
+Desktop.ini
+
+# DotCover
+*.dotCover
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Mono Auto Generated Files
+test-results/
+
+# Backup & Report Files
+*.bak
+*.Backup
+*.tmp
+*.temp
+*.log
+
+# Publish Web Output
+*.Publish.xml
+
+# NCrunch
+*.ncrunch*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# MSTest test Results
+TestResults/
+
+# Build Results of an ATL Project
+[Dd]ebug/
+[Rr]elease/
+Ankh.NoLoad
+
+# IIS Express
+. vs/
+
+# Rider settings
+.idea/
+*.sln.iml
+
+# Local history for Visual Studio
+.localhistory/
+
+# Others
+*.dbmdl
+*.dbmdl-journal
+
+# Entity Framework
+Migrations/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Azure Functions local settings file
+local.settings.json
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# SonarQube
+.sonar/
+
+# Test explorer
+TestResults/
+
+# npm packages
+node_modules/
+
+# Mac
+.DS_Store
+
+# Python virtual environments
+venv/
